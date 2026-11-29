@@ -37,7 +37,13 @@ impl Sha256Hex {
     /// The seal of `bytes`.
     #[must_use]
     pub fn of(bytes: &[u8]) -> Self {
-        Self(format!("{:x}", Sha256::digest(bytes)))
+        use std::fmt::Write as _;
+
+        let mut hex = String::with_capacity(64);
+        for byte in Sha256::digest(bytes) {
+            let _ = write!(hex, "{byte:02x}");
+        }
+        Self(hex)
     }
 
     /// `text` as a seal, refused unless it is exactly 64 lowercase hex digits.
