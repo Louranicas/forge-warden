@@ -184,12 +184,12 @@ def check_timeouts(root):
 # failure propagation, honest scope/flags, inventory binding and the measured budget formula.
 # These pins are not external authority; changing them requires owner review (ADR0006/0009).
 MUTATION_CONTRACT = {
-    ('ci.yml', 'mutation-plan'): 'ead40464329ae65d88e971c65024ddb0c59685f300545e5b7ff1bfee9ca35ab6',
-    ('ci.yml', 'mutation-shards'): 'fb283a1342631e9837b7a77313433a5e5607772011fba36402666667866d491e',
+    ('ci.yml', 'mutation-plan'): '76af4efb9dbd261866f3390bd46cd70821b6bcee4f09ac1271c8ddc1db2e6de9',
+    ('ci.yml', 'mutation-shards'): '7b5f5bfc429d2102e861c8bfe7032de65b6ffa45d7c706435a5ed09d2de0651c',
     ('ci.yml', 'mutation'): 'dcbad6a3b73cbc3e2f5c16fc8e307aa18ed1225ca61f94c4c61d5b8e529d8e02',
     # WP-RUNNER-UP v8: plan and shards gain the routed header and the guarded guest bootstrap only.
-    ('mutation-baseline.yml', 'mutation-plan'): '388a92e62af3f3f0b1e7b340fea30821d25531c2dc103b37f7020b9de7f1d35f',
-    ('mutation-baseline.yml', 'mutation-shards'): 'e9867e6cf81ef1edaa343ae218822bd4070e9d782ad795be6d18d14f8683901a',
+    ('mutation-baseline.yml', 'mutation-plan'): 'fe15edc072f985d0dd362b8cda729b1b60fed8feaae80a8edc620432372f1121',
+    ('mutation-baseline.yml', 'mutation-shards'): '0f3758f310ac0beaf882b43649f71d6bba63b3daf3931e26f48db4a10e578a00',
     ('mutation-baseline.yml', 'full-workspace'): '952432a0135022009d488de17045a82fc742520493518173f5e02fda1e4c6277',
 }
 MUTATION_DRIVER_SHA256 = '79d89f4bc97940b8c28fbe6dfb924232ee2595ac012c427c14edea20da8559e7'

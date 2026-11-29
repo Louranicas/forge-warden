@@ -297,7 +297,7 @@ class Contracts(unittest.TestCase):
             path = root / ".github/workflows/ci.yml"
             original = path.read_text()
             install = ("      - uses: taiki-e/install-action@" + TOOLS.versions(ROOT)['install_action']
-                       + " # v2.90.1\n        with:\n          tool: cargo-mutants@"
+                       + " # v2.90.3\n        with:\n          tool: cargo-mutants@"
                        + TOOLS.versions(ROOT)['cargo_mutants'] + "\n")
             self.assertIn(install, original)
             gate_only_removed = original.replace(install, '', 1)

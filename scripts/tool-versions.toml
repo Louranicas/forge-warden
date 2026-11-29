@@ -9,7 +9,7 @@ cargo_mutants = "27.1.0"
 cargo_deny = "0.20.2"
 
 # Shared immutable installer revision; every declarative CI copy is checked.
-install_action = "c509219cf42fba86913069efd0ade2458c59337b"
+install_action = "cfdb7ed4ccc7c7dce37759eae89dc5674b469b39"
 
 # WP-RUNNER-UP: rustup-init for self-hosted runner-up guests (hosted images ship rustup). The
 # sha256 is the archive's published checksum, verified against an independent download.
