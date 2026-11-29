@@ -456,8 +456,8 @@ def listed_workflow_problems(names):
 # the hostile environment and the shape checks below then run on the new text. The shape checks
 # are kept as diagnostics that explain what a reviewer should look at, not as the control.
 WORKFLOW_SHA256 = {
-    ".github/workflows/ci.yml": "1e2bc5cb1b61ad5a2f28d716c7852c3a288555c41762a3355d6dd38698dd52b1",
-    ".github/workflows/mutation-baseline.yml": "9d34b3fd261b45dbd340245da6a023c32e7d09e825a1199c6823a1e614f8d9d0",
+    ".github/workflows/ci.yml": "bd9377dafa53db427d2caa57baca43ce9087a19c8c14aec213cec60ce60f51af",
+    ".github/workflows/mutation-baseline.yml": "133e1701e3022f3d7fcacdf0eb5c927f7c1f6bfcadc20d7b73bd2641099f2198",
 }
 
 
